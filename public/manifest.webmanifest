@@ -1,0 +1,10 @@
+{
+  "name": "Soleil — French Vocabulary",
+  "short_name": "Soleil",
+  "description": "Your personal French vocabulary notebook",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff9f1",
+  "theme_color": "#f5c99d",
+  "icons": [{"src":"/sun.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
